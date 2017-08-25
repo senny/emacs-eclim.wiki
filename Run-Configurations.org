@@ -38,4 +38,4 @@ Optional keys:
 
 | Key Binding   | Description                  |
 |---------------+------------------------------|
-| ~C-c C-e r r~ | choose configuration and run |
+| ~C-c C-e u r~ | choose configuration and run |
